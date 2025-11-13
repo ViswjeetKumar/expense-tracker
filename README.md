@@ -1,6 +1,11 @@
 # FILE: README.md
 # Expense Tracker
 
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green.svg)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A full-stack expense tracking application with FastAPI backend and vanilla JavaScript frontend.
 
 ## Features
